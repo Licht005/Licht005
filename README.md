@@ -7,7 +7,7 @@ I am an AI Research & Robotics student with strong Research interests in multimo
 My work focuses on exploring algorithms for **representation learning and understanding**, **low-level resource optimization**, **AI architecture design**, and **classical machine learning**.  
 I aim to build systems that are both theoretically grounded and practically useful.
 
-Ultimately, I hope to gain the knowledge and experience needed to contribute to **AGI, superintelligence**, and **world models**.
+Ultimately, I hope to gain the knowledge and experience needed to contribute to **superintelligence**, and **world models**.
 
 ---
 Co-authored the research paper, **Nsanku: Evaluating Zero shot Performance of LLMs for Ghanaian Languages** here: https://arxiv.org/abs/2605.04208
