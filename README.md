@@ -1,8 +1,7 @@
 ## Hey there, Lucas here 👋
 
-An aspiring **AI Research Scientist** and a **Machine Learning Engineer**.
-
-I am an AI Research & Robotics student with strong Research interests in multimodality, language models, system autonomy and reasoning.
+A **Machine Learning Research Engineer** and an aspiring **AI Research Scientist** 
+I am an AI Research & Robotics student with strong Research interests in multimodality, language models, gpu/inference engineering and reasoning.
 
 My work focuses on exploring algorithms for **representation learning and understanding**, **low-level resource optimization**, **AI architecture design**, and **classical machine learning**.  
 I aim to build systems that are both theoretically grounded and practically useful.
@@ -24,6 +23,7 @@ Co-authored the research paper, **Nsanku: Evaluating Zero shot Performance of LL
 - Interpretability and robustness in medical AI.
 - Brain modeling and disease-to-healthy state simulation.
 - Research-oriented ML system design.
+- Inference engineering and High-Performance Computing (HPC)
 
 
 ### 📫 Let's Connect
