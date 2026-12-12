@@ -29,7 +29,7 @@ Co-authored the research paper, **Nsanku: Evaluating Zero shot Performance of LL
 ### 📫 Let's Connect
 * **Email:** lucaskpatah8@gmail.com
 * **Linkedin:** [LinkedIn](https://www.linkedin.com/in/lucas-kpatah-351086376/)
-
+* **Resume/CV:** [Resume](https://docs.google.com/document/d/1jhXlhqbLOCrSLMDeTkt7LWNJfQdY2yTJmcrt9A1pgPs/edit?usp=sharing)
 ---
  ## My stack
  
