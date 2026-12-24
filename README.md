@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg">
-  <img src="./header-light.svg" alt="Lucas Kpatah, machine learning research engineer" width="100%">
-</picture>
+<img src="./hero.svg" alt="Lucas Kpatah, machine learning research engineer. SGD, Momentum and Adam descending a loss landscape." width="100%">
  
 I'm an AI and Robotics student in Ghana working on language models, multimodal learning and representation learning. I also spend a lot of time on the lower-level side: inference, GPU efficiency and what happens inside a transformer.
  
@@ -33,13 +30,28 @@ We tested 19 LLMs on translation between English and 43 Ghanaian languages. None
 </details>
  
 ## Selected work
- 
-| Project | What it does | Built with |
-| :-- | :-- | :-- |
-| **[Verdict AI](https://github.com/Licht005/Verdict-AI)** | Answers questions about Ghanaian law by retrieving from 480 Acts | FAISS, Llama 3.3 70B, Streamlit |
-| **Twi speech recognition** | Gemma 3n adapted to Asante Twi speech with LoRA, trained within a 4-hour T4 limit for a Ghana NLP hackathon | PyTorch, LoRA |
-| **NetWatch** | Watches local network traffic, flags anomalies and decides when to act | tshark, Python, Streamlit |
- 
+
+### [EweBridge](https://github.com/Licht005/ewebridge)
+Does LLM-generated text help translation for a language with little data? I fine-tuned NLLB-200 (600M) with QLoRA on human and synthetic English-Ewe pairs, all on a free Colab T4.
+
+- Fine-tuning gained 2.2 chrF++ into Ewe and 2.8 into English over zero-shot on FLORES-200
+- Synthetic pairs added a little more, while filtering them by back-translation made no measurable difference
+- Found look-alike Greek and Hebrew letters in 327 of the 2,009 Ewe references in FLORES-200
+
+[Code](https://github.com/Licht005/ewebridge) · [Demo](https://huggingface.co/spaces/LucasLicht/ewebridge) · [Model](https://huggingface.co/LucasLicht/ewebridge-nllb-600m-ee-en)
+
+### [ReligionBERT](https://github.com/Licht005/ReligionBERT_DAPT)
+Continued pre-training of BERT and mBERT on Bible text in English and 12 languages. I built three benchmarks to test it (similarity, book classification and extractive QA), plus zero-shot evaluation on five African languages.
+
+[Code](https://github.com/Licht005/ReligionBERT_DAPT) · [Model](https://huggingface.co/LucasLicht/religion-bert)
+
+### [Verdict AI](https://github.com/Licht005/Verdict-AI)
+Ask about Ghana's 1992 Constitution by typing or speaking, and get an answer that cites the article and clause. It combines exact article lookup with FAISS search, Llama 3.3 70B, Whisper and a FastAPI backend.
+
+[Code](https://github.com/Licht005/Verdict-AI)
+
+<img src="./decode.svg" alt="A language model writing 'every language deserves a model that understands it' one word at a time, with attention arcs" width="100%">
+
 ## Research interests
  
 - **Models:** multimodal learning, transformer internals, language model adaptation
