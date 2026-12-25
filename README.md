@@ -45,10 +45,10 @@ Continued pre-training of BERT and mBERT on Bible text in English and 12 languag
 
 [Code](https://github.com/Licht005/ReligionBERT_DAPT) · [Model](https://huggingface.co/LucasLicht/religion-bert)
 
-### [Verdict AI](https://github.com/Licht005/Verdict-AI)
-Ask about Ghana's 1992 Constitution by typing or speaking, and get an answer that cites the article and clause. It combines exact article lookup with FAISS search, Llama 3.3 70B, Whisper and a FastAPI backend.
+### [Noesis Compendium Visuals](https://licht005.github.io/noesis-compendium-visuals/)
+Learn AI and maths by playing with them. Drag vectors and matrices in 2D and 3D, connect blocks to build a working circuit, and see why a wrong connection fails. Vectors, matrices and transformer attention are live, with matching NumPy code in every lesson. It is built in plain JavaScript with its own 3D scenes and block builder, tested and published through GitHub Actions, and based on the Intelligent Systems Compendium.
 
-[Code](https://github.com/Licht005/Verdict-AI)
+[Live site](https://licht005.github.io/noesis-compendium-visuals/) · [Code](https://github.com/Licht005/noesis-compendium-visuals)
 
 <img src="./decode.svg" alt="A language model writing 'every language deserves a model that understands it' one word at a time, with attention arcs" width="100%">
 
