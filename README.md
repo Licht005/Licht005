@@ -5,6 +5,8 @@ I'm an AI and Robotics student in Ghana working on language models, multimodal l
 I contribute to GhanaNLP, where the goal is to make language technology work for African languages. Long term, I want to do research on world models and superintelligence.
  
 [Email](mailto:lucaskpatah8@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/lucas-kpatah-351086376/) &nbsp;·&nbsp; [CV](https://docs.google.com/document/d/1jhXlhqbLOCrSLMDeTkt7LWNJfQdY2yTJmcrt9A1pgPs/edit?usp=sharing) &nbsp;·&nbsp; [Recommendations](https://www.linkedin.com/in/lucas-kpatah-351086376/details/recommendations/)
+
+My Portfolio : https://lucaskpatah.github.io/
  
 ## Publication
  
