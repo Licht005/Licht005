@@ -8,8 +8,29 @@ I contribute to GhanaNLP, where the goal is to make language technology work for
 
 My Portfolio : https://lucaskpatah.github.io/
  
-## Publication
- 
+## Publications
+
+**[EweBridge: Evaluating Back-Translation Filtering and Synthetic Data Scaling for Low-Resource English-Ewe Translation with QLoRA](https://doi.org/10.21203/rs.3.rs-12240576/v1)**<br>
+Sole author. Preprint, Research Square, December 2026.
+
+Checking LLM-generated Ewe training data by back-translation made no measurable difference. Even pairs that failed the check trained a model just as good.
+
+<details>
+<summary>BibTeX</summary>
+
+```bibtex
+@misc{kpatah2026ewebridge,
+  title     = {EweBridge: Evaluating Back-Translation Filtering and Synthetic Data Scaling for Low-Resource English-Ewe Translation with QLoRA},
+  author    = {Kpatah, Lucas Woedem},
+  year      = {2026},
+  publisher = {Research Square},
+  doi       = {10.21203/rs.3.rs-12240576/v1},
+  note      = {Preprint}
+}
+```
+
+</details>
+
 **[Nsanku: Evaluating Zero-Shot Translation Performance of LLMs for Ghanaian Languages](https://arxiv.org/abs/2605.04208)**<br>
 Co-author. arXiv, May 2026.
  
@@ -40,7 +61,7 @@ Does LLM-generated text help translation for a language with little data? I fine
 - Synthetic pairs added a little more, while filtering them by back-translation made no measurable difference
 - Found look-alike Greek and Hebrew letters in 327 of the 2,009 Ewe references in FLORES-200
 
-[Code](https://github.com/Licht005/ewebridge) · [Demo](https://huggingface.co/spaces/LucasLicht/ewebridge) · [Model](https://huggingface.co/LucasLicht/ewebridge-nllb-600m-ee-en)
+[Paper](https://doi.org/10.21203/rs.3.rs-12240576/v1) · [Code](https://github.com/Licht005/ewebridge) · [Demo](https://huggingface.co/spaces/LucasLicht/ewebridge) · [Model](https://huggingface.co/LucasLicht/ewebridge-nllb-600m-ee-en)
 
 ### [ReligionBERT](https://github.com/Licht005/ReligionBERT_DAPT)
 Continued pre-training of BERT and mBERT on Bible text in English and 12 languages. I built three benchmarks to test it (similarity, book classification and extractive QA), plus zero-shot evaluation on five African languages.
@@ -69,4 +90,3 @@ Learn AI and maths by playing with them. Drag vectors and matrices in 2D and 3D,
 ![Pandas](https://img.shields.io/badge/Pandas-30363d?style=flat-square&logo=pandas&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-30363d?style=flat-square&logo=mysql&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-30363d?style=flat-square&logo=jupyter&logoColor=white)
- 
